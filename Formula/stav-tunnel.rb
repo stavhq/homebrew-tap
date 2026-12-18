@@ -5,21 +5,21 @@
 class StavTunnel < Formula
   desc "Serve the models on this machine through Stav (Stav Tunnel)"
   homepage "https://stav.ai"
-  version "0.4.4"
+  version "0.5.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.4.4/stav-tunnel_0.4.4_darwin_amd64.tar.gz"
-      sha256 "8121e1e2e26ffffe23afd9e96490a1aac6380507ae30d8951315fbc4d24cf071"
+      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.5.0/stav-tunnel_0.5.0_darwin_amd64.tar.gz"
+      sha256 "6188e7d71725bcc0f4c95fb954f3801ab81b2b56d1230e93d12b1802eebf5694"
 
       define_method(:install) do
         bin.install "stav-tunnel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.4.4/stav-tunnel_0.4.4_darwin_arm64.tar.gz"
-      sha256 "9874971fa659261b667e3c494b01e5a2043fedbf38eb2d3aef91fa15a85fa262"
+      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.5.0/stav-tunnel_0.5.0_darwin_arm64.tar.gz"
+      sha256 "62abda66a6e2ba264a865142348052c35b69cbb14f0ca1c5a395bdeb5b46d6c4"
 
       define_method(:install) do
         bin.install "stav-tunnel"
@@ -29,15 +29,15 @@ class StavTunnel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.4.4/stav-tunnel_0.4.4_linux_amd64.tar.gz"
-      sha256 "9ba843f06b0473c8aabd4c61fc89f3b2bc7023562d650cc4479721c6e7ecc72e"
+      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.5.0/stav-tunnel_0.5.0_linux_amd64.tar.gz"
+      sha256 "46e62d11470c891bd4e348aeed3f6665aba8f0891dd96b33886a6f7adeca9d24"
       define_method(:install) do
         bin.install "stav-tunnel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.4.4/stav-tunnel_0.4.4_linux_arm64.tar.gz"
-      sha256 "a1682e24726c681cf085bcb10e5b1155ad07f3828b2b1976e75fba1fa0fcaf78"
+      url "https://github.com/stavhq/stav-tunnel/releases/download/v0.5.0/stav-tunnel_0.5.0_linux_arm64.tar.gz"
+      sha256 "b6a94c351b8102da25db2bb24e8976e26876cfb9cf0c4cac2c22942f6af11fd2"
       define_method(:install) do
         bin.install "stav-tunnel"
       end
